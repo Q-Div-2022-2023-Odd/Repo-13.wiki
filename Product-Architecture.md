@@ -10,4 +10,10 @@
 |---------------|-----------------------|
 | Spatial interaction | Yes |
 | Data interaction | Yes |
-| Material interaction | Yes |    
+| Material interaction | Yes |
+
+| Water | Storing in container | Dispensing on tray |
+|-------|----------------------|--------------------|
+| Spatial interaction | No | Yes |
+| Data interaction | No | Yes |
+| Material interaction | No | Yes |    
