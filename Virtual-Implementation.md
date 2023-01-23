@@ -18,7 +18,7 @@ BILL OF MATERIALS:-
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 |1|Tray|Plastic|Tough and high strength ,(12X12X1.5)cm|07|--|
 |2|Reservoir|Acrylic sheet|Tough and high strength,(2ftX6cmX2ft)|1|Cutting & Bending|
-|3|Stand|Acrylic sheet|Tough and high strength,(56X56X7)cm|1|cutting & Bending|
+|3|Stand|Acrylic sheet|Tough and high strength,(56X56X7)cm|1|Cutting & Bending|
 |4|Stepper motor|--|Small|1|--|
 |5|Aurdino|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
