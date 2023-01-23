@@ -11,3 +11,8 @@ CIRCUIT DIAGRAM:
 FLOW CHART:-
 
 <img width="359" alt="FC" src="https://user-images.githubusercontent.com/119669190/214105252-791bd4e5-3412-4260-8632-d75857dff3ed.png">
+
+BILL OF MATERIALS:-
+
+|Sl no|Part Name|Material with which part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|--------------------------------------|--------------------------|-----------------|-----------------------------|
