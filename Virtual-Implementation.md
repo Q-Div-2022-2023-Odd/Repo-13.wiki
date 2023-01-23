@@ -14,5 +14,13 @@ FLOW CHART:-
 
 BILL OF MATERIALS:-
 
-|Sl no|Part Name|Material with which part is made up of|Description about the part|Quantity required|Fabrication process if needed|
-|-----|---------|--------------------------------------|--------------------------|-----------------|-----------------------------|
+|Sl no| Part Name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
+|-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
+|1|Tray|Plastic|Tough and high strength ,(12*12*1.5)cm|07|--|
+|2|Reservoir|Acrylic sheet|Tough and high strength,(2ft*6cm*2ft)|1|Cutting & Bending|
+|3|Stand|Acrylic sheet|Tough and high strength,(56*56*7)cm|1|cutting & Bending|
+|4|Stepper motor|--|Small|1|--|
+|5|Aurdino|--|--|1|--|
+|6|Bread board|--|Medium size|1|--|
+|7|Belt|Plastic|Tough and High strength|1|--|
+|8|Adafter|--|Sufficient Power|1|--|
