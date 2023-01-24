@@ -15,7 +15,6 @@ FLOW CHART:-
 
 <img width="359" alt="FC" src="https://user-images.githubusercontent.com/119669190/214105252-791bd4e5-3412-4260-8632-d75857dff3ed.png">
 
-![image](https://user-images.githubusercontent.com/119669190/214314811-c33c7156-46e6-4a0c-98e3-2020aa43bf26.png)
 
 2.Seed dispensor
 
