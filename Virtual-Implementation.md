@@ -10,7 +10,13 @@ CIRCUIT DIAGRAM:-
 
 FLOW CHART:-
 
+1.Rotation of tray
+
 <img width="359" alt="FC" src="https://user-images.githubusercontent.com/119669190/214105252-791bd4e5-3412-4260-8632-d75857dff3ed.png">
+
+2.Seed dispensor
+
+![image](https://user-images.githubusercontent.com/119686238/214292972-5db010d0-22f5-4d1d-a67e-91d18bad6667.png)
 
 BILL OF MATERIALS:-
 
@@ -32,4 +38,5 @@ Bill of Material:-
 |2|Mini D C Motor|Metal and Magnet|Used to pump water|01|--|
 |3|
 |4|
+
 
