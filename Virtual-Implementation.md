@@ -1,4 +1,3 @@
-Subsystem 1:-
 
 MODEL:-
 
@@ -17,6 +16,11 @@ FLOW CHART:-
 2.Seed dispensor
 
 ![image](https://user-images.githubusercontent.com/119686238/214292972-5db010d0-22f5-4d1d-a67e-91d18bad6667.png)
+
+3.Growing lights
+
+![image](https://user-images.githubusercontent.com/120583564/214295928-ccc2797d-d6ee-4c11-8ea1-b0bc2bf71fc8.png)
+
 
 BILL OF MATERIALS:-
 
