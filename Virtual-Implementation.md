@@ -30,7 +30,7 @@ BILL OF MATERIALS:-
 |2|Reservoir|Acrylic sheet|Tough and high strength,(2ftX6cmX2ft)|1|Cutting & Bending|
 |3|Stand|Acrylic sheet|Tough and high strength,(56X56X7)cm|1|Cutting & Bending|
 |4|Stepper motor|--|Small|1|--|
-|5|Aurdino|--|--|1|--|
+|5|Aurdino MEGA 2560|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
