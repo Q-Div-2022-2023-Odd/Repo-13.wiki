@@ -61,6 +61,12 @@ Bill of Material:-
 |4|
 
 
+Final Model:-
+
+<img width="358" alt="explore" src="https://user-images.githubusercontent.com/119669190/214368737-6b6ab32a-399c-4367-843a-d3b4c89c3000.png">
+
+
+
 
 
 
