@@ -25,6 +25,11 @@ BILL OF MATERIALS:-
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
 
-
-
+Bill of Material:-
+|Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
+|------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
+|1|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
+|2|Mini D C Motor|Metal and Magnet|Used to pump water|01|--|
+|3|
+|4|
 
