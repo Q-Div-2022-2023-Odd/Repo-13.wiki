@@ -9,7 +9,7 @@ CIRCUIT DIAGRAM:-
 
 ![circuit](https://user-images.githubusercontent.com/120583564/214347549-29a3a5a6-b1b0-4949-bc2a-941baa5a3656.PNG)
 
-![system (2)](https://user-images.githubusercontent.com/120583564/214348287-ba098893-1144-4761-b509-da56f82847e6.PNG)
+
 
 
 FLOW CHART:-
