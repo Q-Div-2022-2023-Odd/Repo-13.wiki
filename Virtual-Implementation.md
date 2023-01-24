@@ -50,6 +50,7 @@ Bill of Materials:
 |2| Circular structure | Acrylic sheet | High strength | 1 | Cutting and hole making |
 |3| Arduino MEGA 2560 |--|--|1|--|
 |4| Bread board |--|Medium size |1|--|
+|5| LDR sensor |--| which sense the light intensity |  1 |--|
 
 Bill of Material:-
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
