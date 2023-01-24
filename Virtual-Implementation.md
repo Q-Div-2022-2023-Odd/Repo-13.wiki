@@ -1,28 +1,28 @@
 
 MODEL:-
-
-<img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214061977-10243dfa-6ea6-48fd-b153-059a00b9c7b6.png">
-
-
+1.Rotation of Tray
+<img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214061977-10243dfa-6ea6-48fd-b153-059a00b9c7b6.png"
 
 
-
+2.Seed dispenser
 
 
 <img width="285" alt="s" src="https://user-images.githubusercontent.com/119669190/214375685-01b8d79f-ca5b-49f4-8249-1e3e55d1ea4c.png">
-
+3.growing lights 
 
 ![WhatsApp Image 2023-01-24 at 8 14 32 PM](https://user-images.githubusercontent.com/119669190/214372721-4e1e7dae-96b8-48a2-b9a0-19125aff5aef.jpeg)
-
+4.Watering System
 
 <img width="427" alt="manish" src="https://user-images.githubusercontent.com/119669190/214374265-a9d25d62-a9b9-4367-a5a2-e7428352d781.png">
 
 
 
 CIRCUIT DIAGRAM:-
+1.Circuit diagram of Rotation of tray Subsystem
 
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
 
+3.circuit diagram of Growling lights
 ![circuit](https://user-images.githubusercontent.com/120583564/214347549-29a3a5a6-b1b0-4949-bc2a-941baa5a3656.PNG)
 
 
@@ -34,7 +34,7 @@ FLOW CHART:-
 
 ![image](https://user-images.githubusercontent.com/119669190/214315970-0af5355f-bbfc-49c6-8478-5f11c224d2bd.png)
 
-2.Seed dispensor
+2.Seed dispenser
 
 ![image](https://user-images.githubusercontent.com/119686238/214292972-5db010d0-22f5-4d1d-a67e-91d18bad6667.png)
 
@@ -59,7 +59,7 @@ BILL OF MATERIALS:-
 
 
 
-Bill of Materials:
+Bill of Materials of Growing lights subsystem:
 |sl no| Part name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 |1| Grow lights | LED | Energy efficient and can emit specific wavelength | 4 |--|
