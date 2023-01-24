@@ -7,7 +7,16 @@ MODEL:-
 
 
 
+
+
+<img width="285" alt="s" src="https://user-images.githubusercontent.com/119669190/214375685-01b8d79f-ca5b-49f4-8249-1e3e55d1ea4c.png">
+
+
 ![WhatsApp Image 2023-01-24 at 8 14 32 PM](https://user-images.githubusercontent.com/119669190/214372721-4e1e7dae-96b8-48a2-b9a0-19125aff5aef.jpeg)
+
+
+<img width="427" alt="manish" src="https://user-images.githubusercontent.com/119669190/214374265-a9d25d62-a9b9-4367-a5a2-e7428352d781.png">
+
 
 
 CIRCUIT DIAGRAM:-
