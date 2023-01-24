@@ -8,6 +8,8 @@ CIRCUIT DIAGRAM:-
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
 
 
+![system](https://user-images.githubusercontent.com/120583564/214315531-77789605-2f60-4fda-8d23-4762ac760df0.PNG)
+
 
 FLOW CHART:-
 
@@ -15,6 +17,7 @@ FLOW CHART:-
 
 <img width="359" alt="FC" src="https://user-images.githubusercontent.com/119669190/214105252-791bd4e5-3412-4260-8632-d75857dff3ed.png">
 
+![image](https://user-images.githubusercontent.com/119669190/214314811-c33c7156-46e6-4a0c-98e3-2020aa43bf26.png)
 
 2.Seed dispensor
 
