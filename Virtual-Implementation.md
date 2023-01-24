@@ -8,6 +8,7 @@ CIRCUIT DIAGRAM:-
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
 
 
+
 FLOW CHART:-
 
 1.Rotation of tray
