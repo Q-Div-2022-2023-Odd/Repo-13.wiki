@@ -7,6 +7,7 @@ CIRCUIT DIAGRAM:-
 
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
 
+![circuit](https://user-images.githubusercontent.com/120583564/214347549-29a3a5a6-b1b0-4949-bc2a-941baa5a3656.PNG)
 
 
 
