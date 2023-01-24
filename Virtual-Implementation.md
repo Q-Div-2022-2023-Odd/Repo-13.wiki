@@ -3,6 +3,13 @@ MODEL:-
 
 <img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214061977-10243dfa-6ea6-48fd-b153-059a00b9c7b6.png">
 
+
+
+
+
+![WhatsApp Image 2023-01-24 at 8 14 32 PM](https://user-images.githubusercontent.com/119669190/214372721-4e1e7dae-96b8-48a2-b9a0-19125aff5aef.jpeg)
+
+
 CIRCUIT DIAGRAM:-
 
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
