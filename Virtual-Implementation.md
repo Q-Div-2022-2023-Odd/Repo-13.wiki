@@ -40,6 +40,17 @@ BILL OF MATERIALS:-
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
 
+
+
+
+Bill of Materials:
+|sl no| Part name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
+|-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
+|1| Grow lights | LED | Energy efficient and can emit specific wavelength | 4 |--|
+|2| Circular structure | Acrylic sheet | High strength | 1 | Cutting and hole making |
+|3| Arduino MEGA 2560 |--|--|1|--|
+|4| Bread board |--|Medium size |1|--|
+
 Bill of Material:-
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
 |------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
@@ -47,5 +58,13 @@ Bill of Material:-
 |2|Mini D C Motor|Metal and Magnet|Used to pump water|01|--|
 |3|
 |4|
+
+
+
+
+
+
+
+
 
 
