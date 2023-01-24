@@ -24,3 +24,11 @@ BILL OF MATERIALS:-
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adafter|--|Sufficient (or) High Power|1|--|
+
+Subsystem-2
+MODEL:-
+
+
+
+
+CIRCUIT DIAGRAM:-
