@@ -23,12 +23,8 @@ BILL OF MATERIALS:-
 |5|Aurdino|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Plastic|Tough and High strength|1|--|
-|8|Adafter|--|Sufficient (or) High Power|1|--|
-
-Subsystem-2
-MODEL:-
+|8|Adapter|--|Sufficient (or) High Power|1|--|
 
 
 
 
-CIRCUIT DIAGRAM:-
