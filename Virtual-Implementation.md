@@ -48,7 +48,7 @@ FLOW CHART:-
 ![image](https://user-images.githubusercontent.com/120583564/214295928-ccc2797d-d6ee-4c11-8ea1-b0bc2bf71fc8.png)
 
 
-BILL OF MATERIALS:-
+BILL OF MATERIALS (TRAY SUBSYSTEM):-
 
 |Sl no| Part Name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
