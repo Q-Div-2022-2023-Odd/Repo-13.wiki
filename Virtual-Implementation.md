@@ -2,16 +2,20 @@
 MODEL:-1.Rotation of the tray
 
 
-<img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214061977-10243dfa-6ea6-48fd-b153-059a00b9c7b6.png"
+<img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214434504-bb80046d-3df7-4e7b-9d7f-5d23ec035bc0.png">
 
 
 2.Seed dispenser
 
 
 <img width="285" alt="s" src="https://user-images.githubusercontent.com/119669190/214375685-01b8d79f-ca5b-49f4-8249-1e3e55d1ea4c.png">
+
+
 3.growing lights 
 
 ![WhatsApp Image 2023-01-24 at 8 14 32 PM](https://user-images.githubusercontent.com/119669190/214372721-4e1e7dae-96b8-48a2-b9a0-19125aff5aef.jpeg)
+
+
 4.Watering System
 
 <img width="427" alt="manish" src="https://user-images.githubusercontent.com/119669190/214374265-a9d25d62-a9b9-4367-a5a2-e7428352d781.png">
