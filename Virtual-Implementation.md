@@ -1,54 +1,63 @@
 
-MODEL:-1.Rotation of the tray
+# Sub system model:-
+## 1.Rotation of the tray
 
 
 <img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214434504-bb80046d-3df7-4e7b-9d7f-5d23ec035bc0.png">
 
 
-2.Seed dispenser
+## 2.Seed dispenser
 
 
 <img width="285" alt="s" src="https://user-images.githubusercontent.com/119669190/214375685-01b8d79f-ca5b-49f4-8249-1e3e55d1ea4c.png">
 
 
-3.growing lights 
+## 3.growing lights 
 
 ![WhatsApp Image 2023-01-24 at 8 14 32 PM](https://user-images.githubusercontent.com/119669190/214372721-4e1e7dae-96b8-48a2-b9a0-19125aff5aef.jpeg)
 
 
-4.Watering System
+## 4.Watering System
 
 <img width="427" alt="manish" src="https://user-images.githubusercontent.com/119669190/214374265-a9d25d62-a9b9-4367-a5a2-e7428352d781.png">
 
 
 
-CIRCUIT DIAGRAM:-
-1.Circuit diagram of Rotation of tray Subsystem
+# CIRCUIT DIAGRAM:-
+
+## 1.Circuit diagram of Rotation of tray Subsystem
 
 <img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
 
-3.circuit diagram of Growling lights
+## 2.Circuit diagram of Seed dispensor
+
+![Screenshot (11)](https://user-images.githubusercontent.com/119686238/214452360-d4ce9187-5b8c-4cb3-8554-52bc8b517b64.png)
+
+## 3.circuit diagram of Growling lights
+
 ![circuit](https://user-images.githubusercontent.com/120583564/214347549-29a3a5a6-b1b0-4949-bc2a-941baa5a3656.PNG)
 
 
 
 
-FLOW CHART:-
+# FLOW CHART:-
 
-1.Rotation of tray:-
+## 1.Rotation of tray:-
 
 ![image](https://user-images.githubusercontent.com/119669190/214315970-0af5355f-bbfc-49c6-8478-5f11c224d2bd.png)
 
-2.Seed dispenser
+## 2.Seed dispenser
 
 ![image](https://user-images.githubusercontent.com/119686238/214292972-5db010d0-22f5-4d1d-a67e-91d18bad6667.png)
 
-3.Growing lights
+## 3.Growing lights
 
 ![image](https://user-images.githubusercontent.com/120583564/214295928-ccc2797d-d6ee-4c11-8ea1-b0bc2bf71fc8.png)
 
 
-## BILL OF MATERIALS (TRAY SUBSYSTEM):-
+#  BILL OF MATERIALS
+
+## TRAY SUBSYSTEM:-
 
 |Sl no| Part Name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
@@ -61,10 +70,21 @@ FLOW CHART:-
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
 
+## Seed dispensor subsystem
+
+|Sl no.| Part name | Material with which part is made up of | Description about the part | Quantity required | Fibrication process if needed |
+|------|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
+| 1 | Seed dispensing container | Acrylic sheet | Tough and high strength | 2 | Cutting and moulding |
+| 2 | IR Sensor | -- | Obstacle detector | 1 | -- |
+| 3 | Servo motor | -- | 360 degree angle rotation | 1 | -- |
+| 4 | Arduino MEGA 2560 | -- | -- | 1 | -- |
+| 5 | Bread board | -- | Medium size | 1 | -- |
 
 
 
-## Bill of Materials of Growing lights subsystem:
+
+
+## Growing lights subsystem:
 |sl no| Part name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 |1| Grow lights | LED | Energy efficient and can emit specific wavelength | 4 |--|
@@ -73,7 +93,7 @@ FLOW CHART:-
 |4| Bread board |--|Medium size |1|--|
 |5| LDR sensor |--| which sense the light intensity |  1 |--|
 
-## Bill of Material:-
+## Water system:-
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
 |------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
 |1|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
@@ -82,12 +102,9 @@ FLOW CHART:-
 |4|
 
 
-## Bill of material
 
-|Sl no.| Material with which part is made up of | Description about the part | Quantity required | Fibrication process if needed |
-|------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 
-Final Model:-
+# Final Model:-
 
 <img width="358" alt="explore" src="https://user-images.githubusercontent.com/119669190/214368737-6b6ab32a-399c-4367-843a-d3b4c89c3000.png">
 
