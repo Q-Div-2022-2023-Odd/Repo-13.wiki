@@ -48,7 +48,7 @@ FLOW CHART:-
 ![image](https://user-images.githubusercontent.com/120583564/214295928-ccc2797d-d6ee-4c11-8ea1-b0bc2bf71fc8.png)
 
 
-BILL OF MATERIALS (TRAY SUBSYSTEM):-
+## BILL OF MATERIALS (TRAY SUBSYSTEM):-
 
 |Sl no| Part Name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
@@ -64,7 +64,7 @@ BILL OF MATERIALS (TRAY SUBSYSTEM):-
 
 
 
-Bill of Materials of Growing lights subsystem:
+## Bill of Materials of Growing lights subsystem:
 |sl no| Part name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
 |-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 |1| Grow lights | LED | Energy efficient and can emit specific wavelength | 4 |--|
@@ -73,7 +73,7 @@ Bill of Materials of Growing lights subsystem:
 |4| Bread board |--|Medium size |1|--|
 |5| LDR sensor |--| which sense the light intensity |  1 |--|
 
-Bill of Material:-
+## Bill of Material:-
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
 |------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
 |1|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
@@ -81,6 +81,11 @@ Bill of Material:-
 |3|
 |4|
 
+
+## Bill of material
+
+|Sl no.| Material with which part is made up of | Description about the part | Quantity required | Fibrication process if needed |
+|------|----------------------------------------|----------------------------|-------------------|-------------------------------|
 
 Final Model:-
 
