@@ -56,6 +56,10 @@
 
 ![image](https://user-images.githubusercontent.com/120583564/214295928-ccc2797d-d6ee-4c11-8ea1-b0bc2bf71fc8.png)
 
+## 4. Watering System
+
+![Flow Chart](https://user-images.githubusercontent.com/121295237/214521822-01e921e1-7dfe-400a-a908-178a75d9349b.png)
+
 
 #  BILL OF MATERIALS
 
@@ -99,10 +103,11 @@
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
 |------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
 |1|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
-|2|Mini D C Motor|Metal and Magnet|Used to pump water|01|--|
-|3|
-|4|
-
+|2|Mini D C Motor|--|Used to pump water|01|--|
+|3|Arduino MEGA 2560|--|--|1|--|
+|4|Bread board |--|Medium size|1|--|
+|5|I R Sensor |--|Obstacle Detector|1|--|
+|6|Servo Motor|--|Accurate rotation|1|--|
 
 
 
