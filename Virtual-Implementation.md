@@ -1,9 +1,8 @@
 
 # Sub system model:-
-## 1.Rotation of the tray
+## 1.The tray subsystem:-
+<img width="328" alt="a" src="https://user-images.githubusercontent.com/119669190/215391593-c0cfd68e-5831-4292-bc19-9ac946ccc1b7.png">
 
-
-<img width="316" alt="expo" src="https://user-images.githubusercontent.com/119669190/214434504-bb80046d-3df7-4e7b-9d7f-5d23ec035bc0.png">
 
 
 ## 2.Seed dispenser
