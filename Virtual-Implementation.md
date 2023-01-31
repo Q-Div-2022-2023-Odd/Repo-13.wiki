@@ -59,7 +59,9 @@
 
 ## 4. Watering System
 
-![Flow Chart](https://user-images.githubusercontent.com/121295237/214521822-01e921e1-7dfe-400a-a908-178a75d9349b.png)
+![flo](https://user-images.githubusercontent.com/121295237/215834424-e8e217f9-a402-4473-9cbf-c2bb5a423bdd.png)
+
+
 
 
 #  BILL OF MATERIALS
