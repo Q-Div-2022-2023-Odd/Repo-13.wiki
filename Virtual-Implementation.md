@@ -142,4 +142,9 @@
 
 
 
+# Final Circuit diagram
+
+
+![Circuit github](https://user-images.githubusercontent.com/121295237/215815483-f3763e12-bc93-4bac-941b-41acfc1e7b72.png)
+
 
