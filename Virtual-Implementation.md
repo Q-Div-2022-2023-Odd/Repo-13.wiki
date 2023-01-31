@@ -38,7 +38,8 @@
 ![circuit](https://user-images.githubusercontent.com/120583564/214347549-29a3a5a6-b1b0-4949-bc2a-941baa5a3656.PNG)
 
 ## 4.Circuit diagram of Watering system
-![Circuit diagram](https://user-images.githubusercontent.com/121295237/214518485-1dcf0b5e-38b5-4dac-8bcd-2339c5eb1a71.png)
+![2023-01-31 git](https://user-images.githubusercontent.com/121295237/215818172-b551377e-f7a2-455d-8601-47aadd7e9eb8.png)
+
 
 
 
