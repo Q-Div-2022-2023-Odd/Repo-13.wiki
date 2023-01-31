@@ -44,4 +44,4 @@ total current rating for stepper DC is=0.5*1.2=0.6A
 
 so total current rating servo motors and stepper DC motors is=1.560+0.6=2.16A
 
-Adafter required is=2.5A @5V
+Adafter required for 2 servo motors and stepper DC motors is=2.5A @5V
