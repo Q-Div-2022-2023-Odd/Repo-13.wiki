@@ -118,7 +118,8 @@
 
 # Final Flowchart
 
-![image](https://user-images.githubusercontent.com/119686238/215803881-146751fb-407b-4930-ac13-a77c6126488d.png)
+![image](https://user-images.githubusercontent.com/119686238/215829343-37cc7bb0-0c94-47e7-8526-59d80496e78d.png)
+
 
 # Final bill of material
 
