@@ -26,7 +26,8 @@
 
 ## 1.Circuit diagram of Rotation of tray Subsystem
 
-<img width="260" alt="C" src="https://user-images.githubusercontent.com/119669190/214105925-3eb382ef-ae55-4f69-8c89-ab90b8acf1e3.png">
+<img width="342" alt="abhi" src="https://user-images.githubusercontent.com/119669190/215817295-96de56de-05c1-4e41-b557-2e7dac4c6948.png">
+
 
 ## 2.Circuit diagram of Seed dispensor
 
