@@ -115,12 +115,31 @@
 
 <img width="358" alt="explore" src="https://user-images.githubusercontent.com/119669190/214368737-6b6ab32a-399c-4367-843a-d3b4c89c3000.png">
 
+# Final Flowchart
 
+![image](https://user-images.githubusercontent.com/119686238/215803881-146751fb-407b-4930-ac13-a77c6126488d.png)
 
+# Final bill of material
 
-
-
-
+|sl no| Part name | Material with which part is made up of | Description about the part | Quantity required | Fabrication process if needed |
+|-----|-----------|----------------------------------------|----------------------------|-------------------|-------------------------------|
+|1|Tray|Plastic|Tough and high strength ,(12X12X1.5)cm|07|--|
+|2|Reservoir|Acrylic sheet|Tough and high strength,(2ftX6cmX2ft)|1|Cutting & Bending|
+|3|Stand|Acrylic sheet|Tough and high strength,(56X56X7)cm|1|Cutting & Bending|
+|4|Stepper motor|--|Small|1|--|
+|5|Aurdino MEGA 2560|--|--|1|--|
+|6|Bread board|--|Medium size|1|--|
+|7|Belt|Plastic|Tough and High strength|1|--|
+|8|Adapter|--|Sufficient (or) High Power|1|--|
+|9|ULN 2003|--|--|1|--|
+|10| Seed dispensing container | Acrylic sheet | Tough and high strength | 2 | Cutting and moulding |
+|11| IR Sensor | -- | Obstacle detector | 1 | -- |
+|12| Servo motor | -- | 360 degree angle rotation | 1 | -- |
+|13| Grow lights | LED | Energy efficient and can emit specific wavelength | 4 |--|
+|14| Circular structure | Acrylic sheet | High strength | 1 | Cutting and hole making |
+|15| LDR sensor |--| which sense the light intensity |  1 |--|
+|16|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
+|17|Mini D C Motor|--|Used to pump water|01|--|
 
 
 
