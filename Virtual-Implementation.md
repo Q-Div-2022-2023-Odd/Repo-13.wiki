@@ -155,10 +155,14 @@
 
 ### calculation for motor and battery sizing
 
-![WhatsApp Image 2023-01-31 at 19 02 26](https://user-images.githubusercontent.com/119686238/215822474-1fd52423-3d45-4f76-b38e-6cf930be4ccf.jpg)
+1 ![WhatsApp Image 2023-01-31 at 19 02 26](https://user-images.githubusercontent.com/119686238/215822474-1fd52423-3d45-4f76-b38e-6cf930be4ccf.jpg)
 
 ![WhatsApp Image 2023-01-31 at 19 03 07](https://user-images.githubusercontent.com/119686238/215822645-54cc679a-f9d7-4295-95c5-303686ae4697.jpg)
 
+2 
+![WhatsApp Image 2023-01-31 at 23 02 44](https://user-images.githubusercontent.com/119686238/215843608-6d5e4204-8d97-4018-b378-49cf6f78fc90.jpg)
+
+![WhatsApp Image 2023-01-31 at 23 03 51](https://user-images.githubusercontent.com/119686238/215843678-540e4b0e-f3bb-47fd-a891-cc3f9b809345.jpg)
 
 
 
