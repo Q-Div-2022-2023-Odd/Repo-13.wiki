@@ -75,7 +75,7 @@
 |5|Aurdino MEGA 2560|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Nylon rubber|Tough and High strength|1|--|
-|8|Adapter|--|Sufficient (or) High Power|1|--|
+|8|Adapter|--|2.5A|1|--|
 |9|ULN 2003|--|--|1|--|
 
 ## Seed dispensor subsystem
@@ -131,7 +131,7 @@
 |5|Aurdino MEGA 2560|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Nylon rubber|Tough and High strength|1|--|
-|8|Adapter|--|Sufficient (or) High Power|1|--|
+|8|Adapter|--|2.5A |1|--|
 |9|ULN 2003|--|--|1|--|
 |10| Seed dispensing container | Acrylic sheet | Tough and high strength | 2 | Cutting and moulding |
 |11| IR Sensor | -- | Obstacle detector | 1 | -- |
@@ -140,7 +140,7 @@
 |14| Circular structure | Acrylic sheet | High strength | 1 | Cutting and hole making |
 |15| LDR sensor |--| which sense the light intensity |  1 |--|
 |16|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
-|17|Mini D C Motor|--|Used to pump water|01|--|
+
 
 
 
