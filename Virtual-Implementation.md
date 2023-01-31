@@ -74,6 +74,7 @@
 |6|Bread board|--|Medium size|1|--|
 |7|Belt|Plastic|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
+|9|ULN 2003|--|--|1|--|
 
 ## Seed dispensor subsystem
 
