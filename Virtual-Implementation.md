@@ -103,11 +103,10 @@
 |Sl no | Part Name | Material with which part is made of | Description about the part | Quantity required | Fabrication process if needed |
 |------|-----------|-------------------------------------|----------------------------|-------------------|-------------------------------|
 |1|Tank|Plastic|Used to store the Water,(25*4)cm|01|--|
-|2|Mini D C Motor|--|Used to pump water|01|--|
-|3|Arduino MEGA 2560|--|--|1|--|
-|4|Bread board |--|Medium size|1|--|
-|5|I R Sensor |--|Obstacle Detector|1|--|
-|6|Servo Motor|--|Accurate rotation|1|--|
+|2|Arduino MEGA 2560|--|--|1|--|
+|3|Bread board |--|Medium size|1|--|
+|4|I R Sensor |--|Obstacle Detector|1|--|
+|5|Servo Motor|--|Accurate rotation|1|--|
 
 
 
