@@ -1,23 +1,6 @@
 Battery Sizing:-
 
 
-No of DC motors used=01
-
-
-Load current of DC motor is=300mA
-
-
-Factor of safety is=1.2
-
-
-Operating voltage of DC motor=12V
-
-
-Total current rating is=300*1.2=360mA @12V.
-
-Adafter used for DC motor is=500mA @12V
-
-
 No of SERVO MOTORS used=02
 
 
