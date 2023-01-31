@@ -72,7 +72,7 @@
 |4|Stepper motor|--|Small|1|--|
 |5|Aurdino MEGA 2560|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
-|7|Belt|Plastic|Tough and High strength|1|--|
+|7|Belt|Nylon rubber|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
 |9|ULN 2003|--|--|1|--|
 
@@ -129,7 +129,7 @@
 |4|Stepper motor|--|Small|1|--|
 |5|Aurdino MEGA 2560|--|--|1|--|
 |6|Bread board|--|Medium size|1|--|
-|7|Belt|Plastic|Tough and High strength|1|--|
+|7|Belt|Nylon rubber|Tough and High strength|1|--|
 |8|Adapter|--|Sufficient (or) High Power|1|--|
 |9|ULN 2003|--|--|1|--|
 |10| Seed dispensing container | Acrylic sheet | Tough and high strength | 2 | Cutting and moulding |
