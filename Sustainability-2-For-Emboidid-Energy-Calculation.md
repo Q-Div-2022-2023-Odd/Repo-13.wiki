@@ -11,3 +11,9 @@
 |Acrylic sheet|0.3|0.15|0.003|0.000135|0.162|1|0.000135|0.162|-|117|18.954|
 
 Total Emboidid Energy=146.611998+55.08+8.213+23.302+28.152+18.954 = 280.312998kg
+To reduce the emboidid enery to reduce it's impact on the environment we can use alternative materials which are as fallows:-
+|Sl.no|Material used|Unit Emboidid Energy|Replaceable material|Unit Emboidid Energy|
+|-----|-------------|--------------------|--------------------|--------------------|
+|1|Acrylic sheet|117|Foam sheet|85|
+|2|Aluminium hallow rod|191|Nylon rod|148|
+|3|Aluminium sheet|191|Plywood|10.4|
