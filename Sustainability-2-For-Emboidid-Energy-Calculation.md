@@ -12,6 +12,7 @@
 |Foam sheet|0.1525|0.1525|0.005|0.0001148|0.0071176|1|0.0001148|0.0071176|-|85|0.604996|
 
 Total Emboided Energy=146.611998+12.24+8.213+23.302+7.344+3.921934+0.604996 = 202.237928MJ.
+
 To reduce the emboided energy to reduce it's impact on the environment we can use alternative materials which are as fallows:-
 |Sl.no|Material used|Unit Emboided Energy|Replaceable material|Unit Emboidid Energy|
 |-----|-------------|--------------------|--------------------|--------------------|
